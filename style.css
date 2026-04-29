@@ -1,10 +1,8 @@
-#FormularioLogin {
-
+body {
+    background-color: aliceblue;
+    background-size: cover;
+    margin: 0;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
-input {
-    width: 800px;
-    height: 40px;
-    border: 2px solid #333;
-    border-radius: 8px;
-}
